@@ -1,25 +1,18 @@
-# AI-101: Machine Learning Assignment — Three Data Modalities
+# AI101 ML Assignment
 
-| Field | Details |
-| :--- | :--- |
-| **Student Name** | Saim Arshad |
-| **Roll No. (SAP ID)** | 70177857 |
-| **Section** | BSRAI (Dept. of Intelligent Systems, UOL) |
-| **GitHub Username** | `savagethe267-hue` |
-| **Repository** | https://github.com/savagethe267-hue/AI101-ML-Assignment-70177857 |
-| **Instructor** | Dr. Muhammad Awais |
+| Name | Roll No. | Section |
+|---|---|---|
+| Saim Arshad | 70177857 | A |
 
-## Attempted Tasks (Graded — One per Pool)
+## Graded tasks
+| Task | Notebook | Report |
+|---|---|---|
+| A2 Concrete Strength | [Notebook](A2_Concrete_Strength/A2_notebook.ipynb) | [PDF](A2_Concrete_Strength/report/70177857_A2_Report.pdf) |
+| B1 Fake Job Postings | [Notebook](B1_Fake_Job_Postings/B1_notebook.ipynb) | [PDF](B1_Fake_Job_Postings/report/70177857_B1_Report.pdf) |
+| C3 Image Captioning | [Notebook](C3_Image_Captioning/C3_notebook.ipynb) | [PDF](C3_Image_Captioning/report/70177857_C3_Report.pdf) |
 
-| Pool | Task ID & Name | Notebook | Report PDF |
-| :--- | :--- | :--- | :--- |
-| **Pool A (Numerical)** | **A2**: Concrete Compressive Strength | `A2_Concrete_Strength/A2_notebook.ipynb` | `A2_Concrete_Strength/report/70177857_A2_Report.pdf` |
-| **Pool B (Numerical + Text)** | **B1**: Fraudulent Job Posting Prediction | `B1_Fake_Job_Postings/B1_notebook.ipynb` | `B1_Fake_Job_Postings/report/70177857_B1_Report.pdf` |
-| **Pool C (Seq2Seq)** | **C2**: Abstractive Summarisation (XSum) | `C2_News_Summarisation/C2_notebook.ipynb` | `C2_News_Summarisation/report/70177857_C2_Report.pdf` |
+## How to run
+1. `pip install -r requirements.txt`
+2. Open the task notebook in Jupyter or Google Colab and run all cells.
 
-## How to Run
-
-1. Clone the repository:
-   ```bash
-   git clone [https://github.com/savagethe267-hue/AI101-ML-Assignment-70177857.git](https://github.com/savagethe267-hue/AI101-ML-Assignment-70177857.git)
-   cd AI101-ML-Assignment-70177857
+All notebooks were run in Google Colab (Python 3.13). The course environment is Python 3.11; the notebooks have not been tested on 3.11. C3 needs a GPU (T4 used). B1 asks you to upload the Kaggle zip.
