@@ -1,0 +1,3 @@
+Language,Train_Mean_Len,Train_Med_Len,Raw_Vocab,Capped_Vocab,Test_OOV_%
+English (Source),15.27,15.0,14154,7889,4.94
+Urdu (Target),15.64,15.0,20690,11145,7.07
