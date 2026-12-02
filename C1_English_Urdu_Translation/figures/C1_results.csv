@@ -1,4 +1,0 @@
-Model,sacreBLEU,chrF
-"Model 1 (GRU+Attn, Greedy)",2.52,19.29
-"Model 1 (GRU+Attn, Beam k=4)",4.09,21.26
-Model 2 (MarianMT opus-mt-en-ur),23.37,44.43
