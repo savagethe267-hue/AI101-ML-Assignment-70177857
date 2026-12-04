@@ -23,4 +23,4 @@ AI Use Disclosure: [AI_DISCLOSURE.md](AI_DISCLOSURE.md)
    ```
 2. Follow each task folder's `data/README.md` (`A2` fetches via `ucimlrepo`; `B1` uploads the Kaggle EMSCAD zip; `C3` downloads Flickr8k via `kagglehub` and uses a T4 GPU).
 3. Open each notebook and run all cells top-to-bottom (`SEED = 42`).
-4. LaTeX sources (`.tex`) and figure assets for each report are stored in `<TaskFolder>/report/source/`.
+4. LaTeX sources (`.tex`) and figure assets for each report are stored in `<TaskFolder>/report/source/` and compile with Tectonic / XeLaTeX.
